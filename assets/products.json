@@ -1,0 +1,65 @@
+[
+  {
+    "id": "TOY-001",
+    "name": "Boneca Princesa Encantada",
+    "price": 89.90,
+    "stock": 25,
+    "icon": "doll",
+    "shortDescription": "Boneca articulada com vestido e acessórios.",
+    "longDescription": "Boneca de 30cm com 10 pontos de articulação, vestido bordado removível, coroa, sapatos e varinha mágica. Cabelos macios e penteáveis. Indicada para crianças a partir de 3 anos. Estimula a criatividade e o faz-de-conta."
+  },
+  {
+    "id": "TOY-002",
+    "name": "Carrinho de Controle Turbo",
+    "price": 129.90,
+    "stock": 18,
+    "icon": "car",
+    "shortDescription": "Carrinho RC com até 30m de alcance.",
+    "longDescription": "Carrinho de controle remoto com frequência 2.4GHz, alcance de até 30 metros, velocidade máxima de 15 km/h e bateria recarregável via USB. Faróis de LED e suspensão dianteira. Ideal para crianças a partir de 6 anos."
+  },
+  {
+    "id": "TOY-003",
+    "name": "Blocos de Montar 200 Peças",
+    "price": 74.90,
+    "stock": 40,
+    "icon": "blocks",
+    "shortDescription": "Peças coloridas compatíveis com grandes marcas.",
+    "longDescription": "Kit com 200 peças coloridas de encaixe em plástico ABS resistente e não tóxico. Compatível com outros sistemas de blocos do mercado. Desenvolve coordenação motora, raciocínio espacial e criatividade. Para crianças a partir de 4 anos."
+  },
+  {
+    "id": "TOY-004",
+    "name": "Pelúcia Urso Dorminhoco",
+    "price": 59.90,
+    "stock": 50,
+    "icon": "teddy",
+    "shortDescription": "Urso macio com som de coração para bebês.",
+    "longDescription": "Pelúcia de 40cm com tecido ultra-macio hipoalergênico e enchimento antialérgico. Emite suave som de coração que acalma bebês na hora de dormir. Lavável na máquina. Indicado para bebês a partir de 0 meses. Certificado pelo Inmetro."
+  },
+  {
+    "id": "TOY-005",
+    "name": "Kit Massinha Divertida 10 Cores",
+    "price": 44.90,
+    "stock": 60,
+    "icon": "clay",
+    "shortDescription": "Massinha não tóxica que não resseca.",
+    "longDescription": "Kit com 10 potes de 50g cada em cores vibrantes, 6 moldes temáticos (animais, frutas e letras) e 1 rolo. Fórmula especial que não resseca ao ar e é totalmente não tóxica. Estimula a coordenação motora fina e a criatividade. Para crianças a partir de 2 anos."
+  },
+  {
+    "id": "TOY-006",
+    "name": "Quebra-Cabeça Mundo Animal 100 Peças",
+    "price": 39.90,
+    "stock": 35,
+    "icon": "puzzle",
+    "shortDescription": "Ilustração colorida com animais do mundo.",
+    "longDescription": "Quebra-cabeça de 100 peças grandes em papelão grosso de 2mm com ilustração educativa de animais dos 5 continentes. Acompanha pôster com curiosidades. Desenvolvido para crianças de 5 a 10 anos, estimula atenção, paciência e raciocínio lógico."
+  },
+  {
+    "id": "TOY-007",
+    "name": "Pista de Corrida Loop Radical",
+    "price": 199.90,
+    "stock": 10,
+    "icon": "track",
+    "shortDescription": "Pista com looping duplo e 2 carrinhos inclusos.",
+    "longDescription": "Pista de corrida com 3 metros de extensão, looping duplo, rampa de lançamento e 2 carrinhos a fricção inclusos. Montagem simples por encaixe. Peças em plástico resistente e seguro. Indicada para crianças a partir de 4 anos. Estimula a brincadeira em grupo."
+  }
+]
