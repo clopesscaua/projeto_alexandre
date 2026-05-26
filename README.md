@@ -2,7 +2,7 @@
 
 Projeto didático para Android Studio, inspirado na apostila **Loja Online Simples com Flutter e Dart** — com temática de loja de periféricos gamer.
 
- - Joao Vitor Silva Andrade
+ - Cauã Lopes Nobre do Nascimento
  - Escola Técnica Estadual Juscelino Kubitschek de Oliveira
  - Diadema / SP
 
